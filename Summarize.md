@@ -20,19 +20,17 @@
 ## Structure
 Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
 
-*Firstly*, the fft converts polynomial coefficient form to point-value form.
+### coefficient form to point-value form
 
-Classic fft converts coefficient form to point-value form by evaluating with nth unity of root with `dft`.
+Classic fft: evaluating by nth unity of root multiplicative group with `dft` operation.
 
-Ecfft converts coefficient form to point-value form by evaluating with coset in `enter` operation.
+Ecfft: evaluating by coset with `enter` operation.
 
-*Secondly*, the fft converts point-value form to coefficient form.
+### point-value form to coefficient form
 
-Classic fft converts point-value form to coefficient form by evaluating with inverse of nth unity of root with `dft` and multiply by inverse of `n`.
+Classic fft: evaluating by inverse of nth unity of root multiplicative group and multiplying by inverse of `n` with `idft`.
 
-Ecfft converts point-value form to coefficient form by `exit` operation.
-
-Coefficient form -> Evaluation(point and value) form -> Coefficient form
+Ecfft: `exit` operation.
 
 When performing multiplication, multiplying point-wise in point-value form.
 
