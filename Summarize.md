@@ -68,7 +68,7 @@ In these algorithms, `EXTEND` algorithm is used and it's also implemented as div
 ### precomputation
 It's necessary to find the curve which has multiplicative subgroup whose order is dividable by $2^k$.
 
-This module uses $2^14$ multiplicative subgroup and can be found by brute force with following script.
+This module uses $2^{14}$ multiplicative subgroup and can be found by brute force with following script.
 https://github.com/ashWhiteHat/ecfft_utils/blob/master/scripts/params/1_get_curve.sage#L5
 
 When we want to use fft for higher degree, need to find higher order multiplicative subgroup but it takes forever with above script so is necessary to implement more efficiency library.
