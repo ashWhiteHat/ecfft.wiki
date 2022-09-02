@@ -37,6 +37,7 @@ When performing multiplication, multiplying point-wise in point-value form.
 - [ ] extend operation to for loop
 - [ ] precompute powered coset
 - [ ] parallelize butterfly arithmetic
+- [ ] bottom up higher degree
 
 ## Reference
 
