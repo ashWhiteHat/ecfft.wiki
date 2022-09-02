@@ -15,6 +15,8 @@
 | 11  | 138.10 ms 139.61 ms 141.37 ms | 251.39 µs 260.67 µs 271.11 µs | 138.47 ms 139.82 ms 141.46 ms |
 | 12  | 543.58 ms 547.98 ms 552.62 ms | 464.88 µs 470.48 µs 476.79 µs | 296.90 ms 298.69 ms 300.51 ms |
 
+634.86 times slower than classic fft.
+
 ## Structure
 
 In fft, firstly, it converts polynomial to fft representation often be evaluation form.
@@ -26,6 +28,24 @@ Classic fft converts evaluation form to coefficient form by evaluating with inve
 Ecfft converts evaluation form to coefficient form by `exit` operation.
 
 Coefficient form -> Evaluation(point and value) form -> Coefficient form
+
+When performing multiplication, it uses point multiplication during Evaluation form.
+
+## Ecfft Optimization
+
+- [ ] extend operation to for loop
+- [ ] precompute powered coset
+- [ ] parallelize butterfly arithmetic
+
+## Reference
+
+- Ecfft operation
+
+https://arxiv.org/pdf/2107.08473.pdf
+
+- Fft polynomial form
+
+http://web.cecs.pdx.edu/~maier/cs584/Lectures/lect07b-11-MG.pdf
 
 ## Problem
 
