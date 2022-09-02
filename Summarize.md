@@ -1,6 +1,25 @@
 # Fft
 
+## Structure
+Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
+
+### coefficient -> point-value
+
+Classic fft: evaluating by nth unity of root multiplicative group with `dft` operation.
+
+Ecfft: evaluating by coset with `enter` operation.
+
+### point-value -> coefficient
+
+Classic fft: evaluating by inverse of nth unity of root multiplicative group and multiplying by inverse of `n` with `idft`.
+
+Ecfft: `exit` operation.
+
+When performing multiplication, multiplying point-wise in point-value form.
+
 ## Bench
+
+### coefficient -> point-value
 
 | degree | naive | classic fft | ecfft |
 | ---- | ---- | ---- | ---- |
@@ -16,23 +35,6 @@
 | 12  | 543.58 ms 547.98 ms 552.62 ms | 464.88 µs 470.48 µs 476.79 µs | 296.90 ms 298.69 ms 300.51 ms |
 
 `634.86` times slower than classic fft when degree = 12.
-
-## Structure
-Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
-
-### coefficient form to point-value form
-
-Classic fft: evaluating by nth unity of root multiplicative group with `dft` operation.
-
-Ecfft: evaluating by coset with `enter` operation.
-
-### point-value form to coefficient form
-
-Classic fft: evaluating by inverse of nth unity of root multiplicative group and multiplying by inverse of `n` with `idft`.
-
-Ecfft: `exit` operation.
-
-When performing multiplication, multiplying point-wise in point-value form.
 
 ## Ecfft Optimization
 
