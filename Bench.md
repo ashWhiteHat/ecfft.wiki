@@ -18,18 +18,19 @@
 `634.86` times slower than classic fft when degree = n.
 
 ## Structure
+Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
 
-In fft, firstly, it converts polynomial to fft representation often be evaluation form.
-Classic fft converts polynomial to evaluation form by evaluating with nth unity of root with `dft`.
-Ecfft converts polynomial to evaluation form by evaluating with coset with `enter` operation.
+Firstly, the fft converts polynomial coefficient form to point-value form.
+Classic fft converts coefficient form to point-value form by evaluating with nth unity of root with `dft`.
+Ecfft converts coefficient form to point-value form by evaluating with coset in `enter` operation.
 
-Secondly, converting evaluation form to normal coefficient form.
-Classic fft converts evaluation form to coefficient form by evaluating with inverse of nth unity of root with `dft` and multiply by inverse of n.
-Ecfft converts evaluation form to coefficient form by `exit` operation.
+Secondly, the fft converts point-value form to coefficient form.
+Classic fft converts point-value form to coefficient form by evaluating with inverse of nth unity of root with `dft` and multiply by inverse of `n`.
+Ecfft converts point-value form to coefficient form by `exit` operation.
 
 Coefficient form -> Evaluation(point and value) form -> Coefficient form
 
-When performing multiplication, it uses point multiplication during Evaluation form.
+When performing multiplication, multiplying point-wise in point-value form.
 
 ## Ecfft Optimization
 
