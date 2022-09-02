@@ -23,11 +23,11 @@ Both has polynomial multiplication so it can be used for bench and need to imple
 ### optimization
 Every algorithm is implemented as divide and conquer.
 
-In these algorithms, `EXTEND` algorithm is used but it's also implemented as divide and conquer.
+In these algorithms, `EXTEND` algorithm is used and it's also implemented as divide and conquer.
 
 It causes a lot of over head when the `n` is not large enough.
 
-`EXTEND` operation should be implemented as for loop when the `n` is not large enough.
+`EXTEND` operation should be `for loop` when the `n` is not large enough.
 
 ### precomputation
 It's necessary to find the curve which has multiplicative subgroup whose order is dividable by $2^k$.
