@@ -40,7 +40,7 @@ https://arxiv.org/pdf/1403.7887.pdf
 
 ### priority
 - [ ] polynomial multiplication bench
-- [ ] implement for loop and divide and conquer EXTEND operation
+- [ ] implement for loop EXTEND operation and select algorithm with proper `n`
 - [ ] find higher multiplicative subgroup library
 
 ## Memo
