@@ -22,10 +22,12 @@ Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/
 
 Firstly, the fft converts polynomial coefficient form to point-value form.
 Classic fft converts coefficient form to point-value form by evaluating with nth unity of root with `dft`.
+
 Ecfft converts coefficient form to point-value form by evaluating with coset in `enter` operation.
 
 Secondly, the fft converts point-value form to coefficient form.
 Classic fft converts point-value form to coefficient form by evaluating with inverse of nth unity of root with `dft` and multiply by inverse of `n`.
+
 Ecfft converts point-value form to coefficient form by `exit` operation.
 
 Coefficient form -> Evaluation(point and value) form -> Coefficient form
