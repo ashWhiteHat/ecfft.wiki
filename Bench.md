@@ -25,7 +25,7 @@ Every algorithm is implemented as divide and conquer.
 
 In these algorithms, `EXTEND` algorithm is used and it's also implemented as divide and conquer.
 
-It causes a lot of over head when the `n` is not large enough.
+`recursive in recursive` causes a lot of over head when the `n` is not large enough.
 
 `EXTEND` operation should be `for loop` when the `n` is not large enough.
 
