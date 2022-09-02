@@ -15,7 +15,7 @@
 | 11  | 138.10 ms 139.61 ms 141.37 ms | 251.39 µs 260.67 µs 271.11 µs | 138.47 ms 139.82 ms 141.46 ms |
 | 12  | 543.58 ms 547.98 ms 552.62 ms | 464.88 µs 470.48 µs 476.79 µs | 296.90 ms 298.69 ms 300.51 ms |
 
-`634.86` times slower than classic fft when degree = n.
+`634.86` times slower than classic fft when degree = 12.
 
 ## Structure
 Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
