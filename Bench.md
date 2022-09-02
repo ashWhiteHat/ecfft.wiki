@@ -1,4 +1,6 @@
-# Bench
+# Fft
+
+## Bench
 
 | degree | naive | fft | fft(opt) |
 | ---- | ---- | ---- | ---- |
@@ -12,6 +14,18 @@
 | 10  | 33.508 ms 33.553 ms 33.601 ms | 70.499 ms 73.846 ms 78.132 ms | 64.990 ms 66.008 ms 67.455 ms |
 | 11  | 138.10 ms 139.61 ms 141.37 ms | 153.01 ms 159.36 ms 166.39 ms | 138.47 ms 139.82 ms 141.46 ms |
 | 12  | 543.58 ms 547.98 ms 552.62 ms | 372.95 ms 387.52 ms 403.00 ms | 296.90 ms 298.69 ms 300.51 ms |
+
+## Structure
+
+In fft, firstly, it converts polynomial to fft representation often be evaluation form.
+Classic fft converts polynomial to evaluation form by evaluating with nth unity of root with `dft`.
+Ecfft converts polynomial to evaluation form by evaluating with coset with `enter` operation.
+
+Secondly, converting evaluation form to normal coefficient form.
+Classic fft converts evaluation form to coefficient form by evaluating with inverse of nth unity of root with `dft` and multiply by inverse of n.
+Ecfft converts evaluation form to coefficient form by `exit` operation.
+
+Coefficient form -> Evaluation(point and value) form -> Coefficient form
 
 ## Problem
 
