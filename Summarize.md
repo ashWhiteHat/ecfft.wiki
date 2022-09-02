@@ -34,7 +34,7 @@ When performing multiplication, multiplying point-wise in point-value form.
 
 ## Ecfft Optimization
 
-- [ ] extend operation to for loop
+- [ ] for loop extend operation
 - [ ] precompute powered coset
 - [ ] parallelize butterfly arithmetic
 - [ ] bottom up higher degree
