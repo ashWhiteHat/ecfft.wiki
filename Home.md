@@ -38,8 +38,8 @@ When performing multiplication, multiplying point-wise in point-value form.
 | 13      | 2356.4      | 1.0494       | 38.161     | 61.74890595 | 36.36458929   |
 | 14      | 9097.0      | 2.2492       | 81.405     | 111.7498925 | 36.19286858   |
 
-`689.26` times slower than classic fft when degree = 14. (2022/9/2)  
-`36.19` times slower than classic fft when degree = 14. (2022/9/5)
+`689.26` times slower than classic fft when degree = 14 (2022/9/2)  
+`36.19` times slower than classic fft when degree = 14 (2022/9/5)
 
 ## Ecfft Optimization
 
