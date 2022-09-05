@@ -4,6 +4,7 @@
 `copy_from_slice` is not necessary.  
 `coeffs.iter_mut` to `coeffs.par_iter_mut`.  
 serial when `n` is enough small.  
+matrix_arithmetic parallelize works fine.
 
 ## Structure
 Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
