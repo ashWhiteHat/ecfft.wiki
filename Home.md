@@ -1,8 +1,7 @@
 # Fft
 
 ## Thought
-`copy_from_slice` is not necessary.  
-`coeffs.iter_mut` to `coeffs.par_iter_mut`.  
+implement extend and par_extend separately.  
 serial when `n` is enough small.  
 matrix_arithmetic parallelize works fine.
 
