@@ -2,7 +2,7 @@
 
 ## Thought
 implement extend and par_extend separately.  
-hardcode logic when k = 0. 
+hardcode logic when k = 0.  
 serial when `n` is enough small.  
 matrix_arithmetic parallelize works fine.
 
