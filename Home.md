@@ -1,10 +1,8 @@
 # Fft
 
 ## Thought
-implement extend and par_extend separately.  
-hardcode logic when k = 0.  
-serial when `n` is enough small.  
-matrix_arithmetic parallelize works fine.
+recursion and parallel can be used both.
+low_degree extension should be implemented as for chunk and parallel.
 
 ## Structure
 Polynomial has two representation [coefficients](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L11) and [point-value](https://github.com/ashWhiteHat/ecfft/blob/master/src/polynomial.rs#L16) form.
