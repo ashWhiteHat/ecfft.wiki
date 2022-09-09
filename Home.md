@@ -2,7 +2,7 @@
 
 ## Thought
 enter takes two coeffs.  
-recursion and parallel can be used both.  
+using both recursion and parallel is problem.  
 low_degree extension should be implemented as for chunk and parallel.
 
 ## Structure
