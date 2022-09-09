@@ -24,7 +24,7 @@ When performing multiplication, multiplying point-wise in point-value form.
 
 ## Bench
 
-[original](https://github.com/wborgeaud/ecfft-bn254#benchmarks).
+[original](https://github.com/wborgeaud/ecfft-bn254#benchmarks)
 
 ### coefficient -> point-value
 
