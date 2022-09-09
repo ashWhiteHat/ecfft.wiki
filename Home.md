@@ -1,7 +1,7 @@
 # Fft
 
 ## Thought
-recursion and parallel can be used both.
+recursion and parallel can be used both.  
 low_degree extension should be implemented as for chunk and parallel.
 
 ## Structure
@@ -90,8 +90,7 @@ When we want to use fft for higher degree, need to find higher order multiplicat
 https://arxiv.org/pdf/1403.7887.pdf
 
 ### priority
-- [ ] polynomial multiplication bench
-- [ ] implement for loop EXTEND operation and select algorithm with proper `n`
+- [ ] implement EXIT and bench polynomials multiplication
 - [ ] find higher multiplicative subgroup library
 
 ## Memo
