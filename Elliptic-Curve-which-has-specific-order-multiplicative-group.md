@@ -13,3 +13,7 @@ https://arxiv.org/pdf/1403.7887.pdf
 - [Baby-step giant-step](https://en.wikipedia.org/wiki/Baby-step_giant-step): $\mathcal{O}(q^{\frac{1}{4}})$
 - [Schoof algorithm](https://fse.studenttheses.ub.rug.nl/21605/1/bMATH_2020_VisserJ.pdf)
 - [SEA algorithm](https://en.wikipedia.org/wiki/Schoof%E2%80%93Elkies%E2%80%93Atkin_algorithm#:~:text=The%20Schoof%E2%80%93Elkies%E2%80%93Atkin%20algorithm,by%20Noam%20Elkies%20and%20A.%20O.%20L.)
+
+## Reference
+
+- [Baby step – Giant Step Algorithm](https://mvpworkshop.co/blog/baby-step-giant-step-algorithm/)
