@@ -2,7 +2,7 @@
 Would like to perform higher degree ecfft so need to find the curve which has bigger multiplicative group whose order is dividable by $2^k$.
 
 ## Naive
-Ecfft is now implemented with the curve which has $2^12$ multiplicative group. When the $k$ is small enough, it's possible to find with brute force.
+Ecfft is now implemented with the curve which has $2^{12}$ multiplicative group. When the $k$ is small enough, it's possible to find with brute force.
 
 ## Sophisticated
 In following paper, there is efficient algorithm to find the curve which has specific order subgroup.
