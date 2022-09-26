@@ -17,3 +17,4 @@ https://arxiv.org/pdf/1403.7887.pdf
 ## Reference
 
 - [Baby step – Giant Step Algorithm](https://mvpworkshop.co/blog/baby-step-giant-step-algorithm/)
+- [Baby Step Giant Step Algorithm](https://github.com/ashutosh1206/Crypton/blob/master/Discrete-Logarithm-Problem/Elliptic-Curve-DLP/Algo-Baby-Step-Giant-Step/README.md)
