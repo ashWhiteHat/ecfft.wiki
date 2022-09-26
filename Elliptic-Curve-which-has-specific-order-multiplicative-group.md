@@ -1,0 +1,15 @@
+# Motivation
+Would like to perform higher degree ecfft so need to find the curve which has bigger multiplicative group whose order is dividable by $2^k$.
+
+## Naive
+Ecfft is now implemented with the curve which has $2^12$ multiplicative group. When the $k$ is small enough, it's possible to find with brute force.
+
+## Sophisticated
+In following paper, there is efficient algorithm to find the curve which has specific order subgroup.
+https://arxiv.org/pdf/1403.7887.pdf
+
+## Calculate Order
+
+- [Baby-step giant-step](https://en.wikipedia.org/wiki/Baby-step_giant-step)
+- [Schoof algorithm](https://fse.studenttheses.ub.rug.nl/21605/1/bMATH_2020_VisserJ.pdf)
+- [SEA algorithm](https://en.wikipedia.org/wiki/Schoof%E2%80%93Elkies%E2%80%93Atkin_algorithm#:~:text=The%20Schoof%E2%80%93Elkies%E2%80%93Atkin%20algorithm,by%20Noam%20Elkies%20and%20A.%20O.%20L.)
