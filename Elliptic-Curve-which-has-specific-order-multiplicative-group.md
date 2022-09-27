@@ -19,3 +19,5 @@ https://arxiv.org/pdf/1403.7887.pdf
 - [Baby step – Giant Step Algorithm](https://mvpworkshop.co/blog/baby-step-giant-step-algorithm/)
 - [Baby Step Giant Step Algorithm](https://github.com/ashutosh1206/Crypton/blob/master/Discrete-Logarithm-Problem/Elliptic-Curve-DLP/Algo-Baby-Step-Giant-Step/README.md)
 - [楕円曲線の位数計算のアルゴリズムの研究](http://memoirs.is.kochi-u.ac.jp/Vol28/MemoirsF28-1.pdf)
+- [Point counting on elliptic curve](https://perso.univ-rennes1.fr/christophe.ritzenthaler/cours/point-counting-ec.pdf)
+- [楕円曲線の構造](https://sehermitage.web.fc2.com/cmath/ec_calc_4.html)
