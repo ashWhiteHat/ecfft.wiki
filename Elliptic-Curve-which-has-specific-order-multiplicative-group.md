@@ -15,7 +15,7 @@ https://arxiv.org/pdf/1403.7887.pdf
 - [SEA algorithm](https://en.wikipedia.org/wiki/Schoof%E2%80%93Elkies%E2%80%93Atkin_algorithm#:~:text=The%20Schoof%E2%80%93Elkies%E2%80%93Atkin%20algorithm,by%20Noam%20Elkies%20and%20A.%20O.%20L.)
 
 ## Reference
-
+### Calculate Order of Elliptic Curve
 - [Baby step – Giant Step Algorithm](https://mvpworkshop.co/blog/baby-step-giant-step-algorithm/)
 - [Baby Step Giant Step Algorithm](https://github.com/ashutosh1206/Crypton/blob/master/Discrete-Logarithm-Problem/Elliptic-Curve-DLP/Algo-Baby-Step-Giant-Step/README.md)
 - [楕円曲線の位数計算のアルゴリズムの研究](http://memoirs.is.kochi-u.ac.jp/Vol28/MemoirsF28-1.pdf)
