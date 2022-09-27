@@ -21,3 +21,4 @@ https://arxiv.org/pdf/1403.7887.pdf
 - [楕円曲線の位数計算のアルゴリズムの研究](http://memoirs.is.kochi-u.ac.jp/Vol28/MemoirsF28-1.pdf)
 - [Point counting on elliptic curve](https://perso.univ-rennes1.fr/christophe.ritzenthaler/cours/point-counting-ec.pdf)
 - [楕円曲線の構造](https://sehermitage.web.fc2.com/cmath/ec_calc_4.html)
+- [固有値に関するフロベニウスの定理とその証明](https://mathlandscape.com/frobenius-theorem/)
