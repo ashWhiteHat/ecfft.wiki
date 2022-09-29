@@ -25,3 +25,6 @@ https://arxiv.org/pdf/1403.7887.pdf
 
 ### Complex Multiplication
 - [PRIMES OF THE FORM x^2 + ny^2](http://www.math.toronto.edu/~ila/Cox-Primes_of_the_form_x2+ny2.pdf)
+
+### 
+- [THE TRACE OF FROBENIUS OF ELLIPTIC CURVES AND THE p-ADIC GAMMA FUNCTION](https://www.math.ttu.edu/~mccarthy/publications/TraceFrob.pdf)
