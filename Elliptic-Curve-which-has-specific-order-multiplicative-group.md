@@ -8,6 +8,9 @@ Ecfft is now implemented with the curve which has $2^{12}$ multiplicative group.
 In following paper, there is efficient algorithm to find the curve which has specific order subgroup.
 https://arxiv.org/pdf/1403.7887.pdf
 
+## Next
+Implement complex multiplication method.
+
 ## Calculate Order of Elliptic Curve
 
 - [Baby-step giant-step](https://en.wikipedia.org/wiki/Baby-step_giant-step): $\mathcal{O}(q^{\frac{1}{4}})$
