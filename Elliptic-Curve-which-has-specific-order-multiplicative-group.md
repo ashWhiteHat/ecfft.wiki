@@ -35,3 +35,6 @@ Implement complex multiplication method.
 
 ### Trace of frobenius
 - [THE TRACE OF FROBENIUS OF ELLIPTIC CURVES AND THE p-ADIC GAMMA FUNCTION](https://www.math.ttu.edu/~mccarthy/publications/TraceFrob.pdf)
+
+### Class Field Theory
+- [Class Field Theory](https://www.jmilne.org/math/CourseNotes/CFT.pdf)
