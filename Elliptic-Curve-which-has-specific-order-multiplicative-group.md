@@ -23,7 +23,7 @@ Implement complex multiplication method.
 - [SEA algorithm](https://en.wikipedia.org/wiki/Schoof%E2%80%93Elkies%E2%80%93Atkin_algorithm#:~:text=The%20Schoof%E2%80%93Elkies%E2%80%93Atkin%20algorithm,by%20Noam%20Elkies%20and%20A.%20O.%20L.)
 
 ## Construct Elliptic Curve Which Has Specific Order Subgroup
-- [CM method](https://math.columbia.edu/~calebji/CM-Final.pdf)
+- [CM method](https://math.columbia.edu/~calebji/CM-Final.pdf): $\mathcal{O}(|D|^{1/2}log|D|)$
 
 ## Reference
 ### Calculate Order of Elliptic Curve
