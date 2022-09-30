@@ -12,9 +12,9 @@ https://arxiv.org/pdf/1403.7887.pdf
 Implement complex multiplication method.
 
 - ongoing  
-https://math.columbia.edu/~calebji/CM-Final.pdf  
-http://www.math.titech.ac.jp/~taguchi/nihongo/cft.pdf  
-https://arxiv.org/pdf/math/0401289.pdf
+1. https://math.columbia.edu/~calebji/CM-Final.pdf
+2. http://www.math.titech.ac.jp/~taguchi/nihongo/cft.pdf
+3. https://arxiv.org/pdf/math/0401289.pdf
 
 ## Calculate Order of Elliptic Curve
 
