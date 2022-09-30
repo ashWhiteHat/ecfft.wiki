@@ -11,6 +11,11 @@ https://arxiv.org/pdf/1403.7887.pdf
 ## Next
 Implement complex multiplication method.
 
+- ongoing  
+https://math.columbia.edu/~calebji/CM-Final.pdf  
+http://www.math.titech.ac.jp/~taguchi/nihongo/cft.pdf  
+https://arxiv.org/pdf/math/0401289.pdf
+
 ## Calculate Order of Elliptic Curve
 
 - [Baby-step giant-step](https://en.wikipedia.org/wiki/Baby-step_giant-step): $\mathcal{O}(q^{\frac{1}{4}})$
