@@ -47,3 +47,13 @@ Implement complex multiplication method.
 ### Class Field Theory
 - [Class Field Theory](https://www.jmilne.org/math/CourseNotes/CFT.pdf)
 - [素イデアル分解法則を考える(ヒルベルトの理論とフロベニウス自己同型)](https://tsujimotter.hatenablog.com/entry/hilbert-theorem)
+
+### WIP
+http://www.isc.meiji.ac.jp/~kurano/soturon/ronbun/13kurano.pdf
+https://www.juen.ac.jp/math/nakagawa/quadnf.pdf
+https://www.youtube.com/watch?v=MtFluwn36bk
+https://mathematics-pdf.com/pdf/number_theory_of_quadratic_fields.pdf
+https://tsujimotter.hatenablog.com/entry/ideal-z5
+https://tsujimotter.hatenablog.com/entry/hilbert-theorem
+https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AD%E3%82%A2%E6%8B%A1%E5%A4%A7%E3%81%A7%E3%81%AE%E7%B4%A0%E3%82%A4%E3%83%87%E3%82%A2%E3%83%AB%E3%81%AE%E5%88%86%E8%A7%A3
+https://core.ac.uk/download/pdf/39195844.pdf
